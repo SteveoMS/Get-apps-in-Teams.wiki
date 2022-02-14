@@ -26,7 +26,7 @@ $scopes =@(
 "AppCatalog.Read.All"
 )
 8. Verify the permissions scopes are loaded in the variable before proceeding. Type "**$scopes**" in the PowerShell windows and hit "Enter"
-9. In the PowerShell window type Connect-MgGraph -Scopes $scopes and hit "Enter"
+9. In the PowerShell window type **Connect-MgGraph -Scopes $scopes** and hit "Enter"
 10. When prompted, login with a Global Administrator account
 11. Accept the permissions we need to run the script
 12. Verify you can list the functions we will be calling Get-Command -Module Microsoft.Graph* "*team*"
