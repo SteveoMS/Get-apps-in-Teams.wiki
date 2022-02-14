@@ -29,6 +29,6 @@ $scopes =@(
 9. In the PowerShell window type Connect-MgGraph -Scopes $scopes and hit "Enter"
 10. When prompted, login with a Global Administrator account
 11. Accept the permissions we need to run the script
-12. Verify you can list the functions we will be calling **Get-Command -Module Microsoft.Graph* "*team*"**
+12. Verify you can list the functions we will be calling Get-Command -Module Microsoft.Graph* "*team*"
 13.If you would like to view the scope of permissions we are granting to the Graph run the following command **(Get-MgContext).Scopes**
 14.In PowerShell navigate to the directory where you placed the **GetAppsInTeams.ps1** and the **ExcludeApps.csv** file 
