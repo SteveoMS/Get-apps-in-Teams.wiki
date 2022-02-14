@@ -6,3 +6,24 @@ The following prerequisites are need in the PowerShell shell for the script to r
 4. In the PowerShell window type **Install-Module Microsoft.Graph** **-AllowClobber -Force** and hit enter
 5. In the PowwerShell window type **Select-MgProfile -Name "v1.0"**
 6. In the PowerShell windows type **Import-Module Microsoft.Graph**
+7. Copy the following information to create a variable called "$scopes". One you have pasted the entire text in the PowerShell window hit "Enter"
+$scopes =@(
+"User.Read.All",
+"TeamsAppInstallation.ReadForUser",
+"TeamsAppInstallation.ReadWriteSelfForUser",
+"TeamsAppInstallation.ReadWriteForUser",
+"Group.ReadWrite.All",
+"GroupMember.ReadWrite.All",
+"openid",
+"profile",
+"TeamMember.ReadWrite.All",
+"TeamsApp.ReadWrite.All",
+"TeamsAppInstallation.ReadWriteForTeam",
+"TeamsAppInstallation.ReadWriteSelfForTeam",
+"TeamSettings.ReadWrite.All",
+"TeamsTab.ReadWrite.All",
+"email",
+"AppCatalog.Read.All"
+)
+8. Verify the permissions scopes are loaded in the variable before proceeding. Type "$scopes" in the PowerShell windows and hit "Enter"
+<image>
