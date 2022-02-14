@@ -6,25 +6,25 @@ The following prerequisites are need in the PowerShell shell for the script to r
 4. In the PowerShell window type **Install-Module Microsoft.Graph** **-AllowClobber -Force** and hit enter
 5. In the PowerShell window type **Select-MgProfile -Name "v1.0"**
 6. In the PowerShell windows type **Import-Module Microsoft.Graph**
-7. Copy the following information to create a variable called "$scopes". One you have pasted the entire text in the PowerShell window hit "Enter"
-$scopes =@(
-"User.Read.All",
-"TeamsAppInstallation.ReadForUser",
-"TeamsAppInstallation.ReadWriteSelfForUser",
-"TeamsAppInstallation.ReadWriteForUser",
-"Group.ReadWrite.All",
-"GroupMember.ReadWrite.All",
-"openid",
-"profile",
-"TeamMember.ReadWrite.All",
-"TeamsApp.ReadWrite.All",
-"TeamsAppInstallation.ReadWriteForTeam",
-"TeamsAppInstallation.ReadWriteSelfForTeam",
-"TeamSettings.ReadWrite.All",
-"TeamsTab.ReadWrite.All",
-"email",
-"AppCatalog.Read.All"
-)
+7. Copy the following information to create a variable called "$scopes". Once you have pasted the entire text in the PowerShell window hit "Enter"
+_$scopes =@(_
+_"User.Read.All",_
+_"TeamsAppInstallation.ReadForUser",_
+_"TeamsAppInstallation.ReadWriteSelfForUser",_
+_"TeamsAppInstallation.ReadWriteForUser",_
+_"Group.ReadWrite.All",_
+_"GroupMember.ReadWrite.All",_
+_"openid",_
+_"profile",_
+_"TeamMember.ReadWrite.All",_
+_"TeamsApp.ReadWrite.All",_
+_"TeamsAppInstallation.ReadWriteForTeam",_
+_"TeamsAppInstallation.ReadWriteSelfForTeam",_
+_"TeamSettings.ReadWrite.All",_
+_"TeamsTab.ReadWrite.All",_
+_"email",_
+_"AppCatalog.Read.All"_
+_)_
 8. Verify the permissions scopes are loaded in the variable before proceeding. Type "**$scopes**" in the PowerShell windows and hit "Enter"
 9. In the PowerShell window type **Connect-MgGraph -Scopes $scopes** and hit "Enter"
 10. When prompted, login with a Global Administrator account
