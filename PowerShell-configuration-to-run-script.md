@@ -28,4 +28,5 @@ $scopes =@(
 8. Verify the permissions scopes are loaded in the variable before proceeding. Type "**$scopes**" in the PowerShell windows and hit "Enter"
 <image>
 9. In the PowerShell window type Connect-MgGraph -Scopes $scopes and hit "Enter"
+
 10. Logon-in with your Global Administrator credentials when prompted
