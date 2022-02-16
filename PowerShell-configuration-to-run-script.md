@@ -1,4 +1,4 @@
-The following prerequisites are need in the PowerShell shell for the script to run successfully.
+The following prerequisites are needed in the PowerShell shell for the script to run successfully.
 
 1. Run PowerShell with the "Run as Administrator.
 2. Set the Microsoft PSGallery as trusted repository with the following command **Set-PSRepository -Name 'PSGallery' -InstallationPolicy Trusted**
