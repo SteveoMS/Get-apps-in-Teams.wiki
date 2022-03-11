@@ -10,7 +10,7 @@ Microsoft Team called "Champions of Contoso" with channels identifying each prod
 Champions List and Owners List
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ScreenShot1.png)
 
-![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/OwnersList.png)
+![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ScreenShot2.png)
 
 The next step is to import the flow for generating Approval requests to join the Champions Team. Use this file [Champions Approval Flow](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/files/ChampionsApprovalFlow_20220311141143.zip)
 
