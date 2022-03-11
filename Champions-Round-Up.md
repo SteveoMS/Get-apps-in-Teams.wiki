@@ -15,4 +15,4 @@ Champions
 
 
 
-![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ApprovalsChampions.png)
+![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ApprovalsChampionsv2.png)
