@@ -13,6 +13,6 @@ Microsoft Team called "Champions of Contoso" with channels identifying each prod
 2️⃣ Champions List: Used to collect feedback responses from those opting in to the Apps in Teams Champions Community
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ScreenShot2V2.png)
 
-➡️ The next step is to import the flow for generating Approval requests to join the Champions Team. Use this file [Champions Approval Flow](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/files/ChampionsApprovalFlow_20220311141143.zip)
+➡️ The next step is to import the flow for generating Approval requests to join the Champions Team. Use this file [Champions Approval Flow](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/files/ChampionsRound-Up_20220311170611.zip)
 
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ApprovalsChampionsv2.png)
