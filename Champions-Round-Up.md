@@ -12,6 +12,6 @@ Champions
 
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/OwnersList.png)
 
-The next step is to import the flow for generating Approval requests to join the Champions Team. The file is located here. 
+The next step is to import the flow for generating Approval requests to join the Champions Team. The file is located here. [Champions Approval Flow](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/files/ChampionsApprovalFlow_20220311141143.zip)
 
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ApprovalsChampionsv2.png)
