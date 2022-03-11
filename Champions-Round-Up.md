@@ -7,12 +7,12 @@ Microsoft Team called "Champions of Contoso" with channels identifying each prod
 
 📃Create two SharePoint lists in the General Channel of your Team.
 
-1️⃣Owners List: Used to collect the Apps and Emails Addresses
+1️⃣ Owners List: Used to collect the Apps and Emails Addresses
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ScreenShot1.png)
 
-2️⃣Champions List: Used to collect feedback responses from those opting in to the Apps in Teams Champions Community
+2️⃣ Champions List: Used to collect feedback responses from those opting in to the Apps in Teams Champions Community
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ScreenShot2.png)
 
-The next step is to import the flow for generating Approval requests to join the Champions Team. Use this file [Champions Approval Flow](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/files/ChampionsApprovalFlow_20220311141143.zip)
+➡️ The next step is to import the flow for generating Approval requests to join the Champions Team. Use this file [Champions Approval Flow](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/files/ChampionsApprovalFlow_20220311141143.zip)
 
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ApprovalsChampionsv2.png)
