@@ -2,5 +2,6 @@ Now that you have the Results.csv from running the Get-Apps-in-Teams PowerShell 
 
 Champions Round-Up consists of creating the following resources,
 Microsoft Team called "Champions of Contoso" with channels identifying each product.
+
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/Team.png)
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/ApprovalsChampions.png)
