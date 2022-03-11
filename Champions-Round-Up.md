@@ -6,6 +6,10 @@ Microsoft Team called "Champions of Contoso" with channels identifying each prod
 ![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/Team.png)
 
 Create two SharePoint lists in the Teams under the General Channel.
+Champions List
+![](https://github.com/SteveoMS/Get-apps-in-Teams/blob/main/images/Championslist.png)
+Owners List
+
 
 
 
