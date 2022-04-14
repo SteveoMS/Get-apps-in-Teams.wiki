@@ -5,7 +5,8 @@ The following prerequisites are needed in the PowerShell shell for the script to
 3. If you would like to see all the dependent packages that will install related to Graph use the following command **Find-Module Microsoft.Graph**
 4. In the PowerShell window type **Install-Module Microsoft.Graph** **-AllowClobber -Force** and hit enter
 5. In the PowerShell window type **Select-MgProfile -Name "v1.0"**
-6. In the PowerShell windows type **Import-Module Microsoft.Graph**
+6. In the PowerShell windows type **Import-Module Microsoft.Graph**.
+Make sure your **Graph Module version is 1.9.5** or higher to not get an error running the script. Type **Get-InstalledModule Microsoft.Graph** to check and Update-Module Microsoft.Graph to update to the latest version
 7. Copy the following information to create a variable called "**$scopes**". Once you have pasted the entire text below in the PowerShell window hit "Enter"  
 _$scopes =@(_
 _"User.Read.All",_
