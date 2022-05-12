@@ -1,4 +1,4 @@
-With the Results.csv from running the Get-Apps-in-Teams PowerShell script let's move to "Champions Round-Up". Watch Video [Champions Round-Up Walk-through video (4mins)](https://livesend.microsoft.com/i/iyOmiyIAQn53V28FlkAQQQw___PPLUSSIGNVuFwDPLUSSIGNRmrW3mGjJptrCpqeV4PII2u2bEzUZYqI9ukwdzM9GAHZRPgMZzKyce8riua1MdU2myC2We8gxShU0NezilpBdzROJb68K7Ww)
+With the Results.csv from running the Get-Apps-in-Teams PowerShell script let's move to "Champions Round-Up". Watch Video [Champions Round-Up Walk-through video (4mins)](https://livesend.microsoft.com/i/iyOmiyIAQn53V28FlkAQQQw___PPLUSSIGNVuFwDPLUSSIGNRmrW3mGjJpuWGfXi5uwhPxTjRb7GFfcg___LSMWFM8v7tu8u2SgT8mqrj8pdbXF3Rd5YVXjqHPLUSSIGNPLUSSIGNskdGraI5gGEcXuE7bPLUSSIGNz73em)
 
 🏆Champions Round-Up consists of creating the following resources,
 Microsoft Team called "Champions of Contoso" with channels identifying each product.
